@@ -1,5 +1,9 @@
 # Inventory API
 
+## Demo en vivo
+
+API desplegada en Render:
+https://inventory-api-9iz9.onrender.com/api/products
 [![CI](https://github.com/JotaP86/inventory-api/actions/workflows/ci.yml/badge.svg)](https://github.com/JotaP86/inventory-api/actions)
 
 API REST para gestionar el stock de un almacén: catálogo de productos, entradas y salidas de mercancía, ajustes por recuento de inventario e historial de movimientos.
